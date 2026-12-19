@@ -1,3 +1,42 @@
 <resources>
     <string name="app_name">WargaRT</string>
+    <string name="login_title">Selamat datang</string>
+    <string name="register_title">Buat akun warga</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="status">Status</string>
+    <string name="admin">Admin</string>
+    <string name="user">User</string>
+    <string-array name="roles">
+        <item>@string/admin</item>
+        <item>@string/user</item>
+    </string-array>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="to_register">Belum punya akun? <b>Daftar di sini</b></string>
+    <string name="to_login">Sudah punya akun? <b>Login di sini</b></string>
+    <string name="required">Kolom ini wajib diisi</string>
+    <string name="logout">Logout</string>
+    <string name="greeting">Halo, %1$s</string>
+    <string name="announcements">Pengumuman</string>
+    <string name="residents">Data Warga</string>
+    <string name="complaints">Pengaduan</string>
+    <string name="add_announcement">Tambah pengumuman</string>
+    <string name="add_resident">Tambah warga</string>
+    <string name="add_complaint">Buat pengaduan</string>
+    <string name="title">Judul</string>
+    <string name="body">Isi</string>
+    <string name="name">Nama lengkap</string>
+    <string name="address">Alamat</string>
+    <string name="phone">No. HP</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="delete_resident">Hapus warga</string>
+    <string name="delete_named_resident">Hapus %1$s dari daftar warga?</string>
+    <string name="empty_residents">Belum ada data warga.</string>
+    <string name="change_status">Ubah status</string>
+    <string name="new_complaint">Baru</string>
+    <string name="in_progress">Diproses</string>
+    <string name="resolved">Selesai</string>
 </resources>

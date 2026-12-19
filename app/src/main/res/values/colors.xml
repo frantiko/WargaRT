@@ -7,4 +7,17 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="pine">#006858</color>
+    <color name="pine_dark">#004C42</color>
+    <color name="mint">#D6F5E9</color>
+    <color name="paper">#F5F8F7</color>
+    <color name="ink">#142F30</color>
+    <color name="muted">#526967</color>
+    <color name="line">#DAE6E2</color>
+    <color name="gold">#FFC660</color>
+    <color name="amber_ink">#884800</color>
+    <color name="amber_pale">#FFF0D4</color>
+    <color name="blue_ink">#224F9A</color>
+    <color name="blue_pale">#E6EEFF</color>
+    <color name="danger">#AE3434</color>
 </resources>

@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_pengumuman"
+        android:icon="@drawable/ic_announcement"
+        android:title="@string/announcements" />
+    <item
+        android:id="@+id/nav_warga"
+        android:icon="@drawable/ic_residents"
+        android:title="@string/residents" />
+    <item
+        android:id="@+id/nav_pengaduan"
+        android:icon="@drawable/ic_complaint"
+        android:title="@string/complaints" />
+</menu>
