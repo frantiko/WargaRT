@@ -34,7 +34,7 @@ Data aplikasi disimpan sementara secara in-memory, tidak menggunakan database.
 
 ## Dibuat oleh
 
-Renal — PJJ Informatika, Universitas Siber Asia
+Frantiko | PJJ Informatika, Universitas Siber Asia
 
 ---
 
